@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manhattan Elite Club</title>
+  <meta name="description" content="Manhattan Elite Club — Private Cultural & Business Salon in Midtown Manhattan. 225 W 34th St, New York." />
+  <link rel="icon" href="assets/img/logo_mec.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+<style>
+  #introSplash{
+    position:fixed; inset:0;
+    background:#000;
+    z-index:9999;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:1;
+    transition: opacity 800ms ease;
+  }
+  #introSplash .intro-inner{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transform: translateZ(0);
+    animation: introPop 1200ms ease forwards;
+  }
+  #introSplash .intro-logo{
+    width:min(520px, 70vw);
+    height:auto;
+    filter: drop-shadow(0 10px 30px rgba(0,0,0,.55));
+  }
+  @keyframes introPop{
+    0%{ transform: scale(.98); opacity:.0; }
+    20%{ opacity:1; }
+    100%{ transform: scale(1); opacity:1; }
+  }
+  body.intro-loaded #introSplash{ opacity:0; pointer-events:none; }
+
+/* About video / Prime Location media */
+.video{position:relative; width:100%; aspect-ratio:16/9; border-radius:18px; overflow:hidden; background:#070707; box-shadow:0 20px 60px rgba(0,0,0,.45);}
+.video video,.video .video-poster{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+.video .video-poster{opacity:1; transition:opacity .6s ease;}
+.video.is-ready .video-poster{opacity:0;}
+@media (max-width: 860px){ .video{aspect-ratio:4/3;} }
+
+</style>
+</head>
+<body>
+<div id="introSplash" aria-hidden="true">
+  <div class="intro-inner">
+    <img src="assets/img/logo_mec.png" alt="Manhattan Elite Club" class="intro-logo" />
+  </div>
+</div>
+
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="brand">
+      <img src="assets/img/logo_mec.png" alt="MEC"/>
+      <div>
+        <b>MANHATTAN ELITE CLUB</b><div class="small">225 W 34th St · New York</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#space">Space</a>
+      <a href="#events">Events</a>
+      <a href="#partnership">Partnership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="lang">
+      <button class="pill lang-btn" data-lang="en">EN</button>
+      <button class="pill lang-btn" data-lang="zh">中文</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-content">
+    <div class="kicker i18n"
+      data-en="Private Cultural & Business Salon · Midtown Manhattan"
+      data-zh="私享文化与商业沙龙 · 曼哈顿中城"></div>
+
+    <div class="h1 i18n"
+      data-en="Manhattan Elite Club"
+      data-zh="曼哈顿精英俱乐部"></div>
+
+    <p class="sub i18n"
+      data-en="A refined, invitation-led space for founders, creators and brands—designed for meaningful conversations, launches, salons and private gatherings."
+      data-zh="一处克制、舒适且有审美的私享空间，为企业家、创作者与品牌而设：适合发布会、沙龙、私宴与高质量聚会。"></p>
+
+    <div class="cta">
+      <a class="btn primary" href="#space"><span class="i18n" data-en="Explore the Space" data-zh="浏览空间">Explore the Space</span></a>
+      <a class="btn" href="#contact"><span class="i18n" data-en="Book a Visit" data-zh="预约看场">Book a Visit</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="i18n" data-en="About" data-zh="关于我们">About</h2>
+    <div class="grid2">
+      <div>
+        <p class="i18n"
+          data-en="A quiet‑luxury salon aesthetic—gallery‑grade, art‑forward, and impeccably hosted. Designed to feel like a Midtown living room for founders, creators and brands: calm, refined, and intentionally intimate."
+          data-zh="静奢而克制的沙龙气质——兼具画廊级呈现、艺术氛围与细致服务。为创始人、创作者与品牌打造的“曼哈顿客厅”：安静、精致、亲密而有分寸。">A quiet‑luxury salon aesthetic—gallery‑grade, art‑forward, and impeccably hosted. Designed to feel like a Midtown living room for founders, creators and brands: calm, refined, and intentionally intimate.</p>
+        <div class="badges">
+          <span class="badge i18n" data-en="Invitation-led" data-zh="邀请制">Invitation-led</span>
+          <span class="badge i18n" data-en="Brand Launches" data-zh="品牌发布">Brand Launches</span>
+          <span class="badge i18n" data-en="Private Salons" data-zh="私享沙龙">Private Salons</span>
+          <span class="badge i18n" data-en="Founder Gatherings" data-zh="创业者聚会">Founder Gatherings</span>
+          <span class="badge i18n" data-en="Art & Jewelry" data-zh="艺术与珠宝">Art & Jewelry</span>
+        </div>
+        <hr class="sep" />
+        <p class="small i18n"
+           data-en="Tip: Replace the hero image and add your club video to assets/video/club.mp4 for a cinematic homepage."
+           data-zh="提示：你可以替换首屏图片，并将会所视频放到 assets/video/club.mp4，即可做成电影感视频首屏。"></p>
+      </div>
+
+      <div class="card">
+        <div class="video">
+          <img class="video-poster" src="assets/img/entrance_1.jpg" alt="Manhattan Elite Club entrance" loading="lazy"/>
+          <video src="assets/video/club.mp4" poster="assets/img/entrance_1.jpg" preload="metadata" autoplay muted loop playsinline></video>
+          <div class="overlay i18n"
+            data-en=""
+            data-zh=""></div>
+        </div>
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Prime Location" data-zh="黄金地段">Prime Location</div>
+          <p class="i18n"
+             data-en="225 W 34th St · Steps from Penn Station · Street-level access"
+             data-zh="225 W 34th St · 距宾州车站数步 · 临街入口，抵达便捷"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="space">
+  <div class="container">
+    <h2 class="i18n" data-en="Space" data-zh="空间展示">Space</h2>
+    <p class="i18n"
+      data-en="Designed for premium gatherings—gallery-level aesthetics, immersive display tech, and flexible layouts."
+      data-zh="为高端聚会而设计：画廊级美学、沉浸式显示系统、灵活布局。"></p>
+
+    <div class="gallery">
+      <div class="gimg span12"><img src="assets/img/exterior_street_2.jpg" alt="Exterior"/></div>
+
+      <div class="gimg span6"><img src="assets/img/entrance_1.jpg" alt="Entrance"/></div>
+      <div class="gimg span6"><img src="assets/img/entrance_2.jpg" alt="Entrance"/></div>
+
+      <div class="gimg span8"><img src="assets/img/hall_1.jpg" alt="Main hall"/></div>
+      <div class="gimg span4"><img src="assets/img/hall_5.jpg" alt="Reception"/></div>
+
+      <div class="gimg span6"><img src="assets/img/ledwall_1.jpg" alt="LED wall"/></div>
+      <div class="gimg span6"><img src="assets/img/ledwall_2.jpg" alt="Projection"/></div>
+
+      <div class="gimg span6"><img src="assets/img/meeting_1.jpg" alt="Meeting room"/></div>
+      <div class="gimg span6"><img src="assets/img/meeting_4.jpg" alt="Meeting room"/></div>
+
+      <div class="gimg span6"><img src="assets/img/corridor_wc_1.jpg" alt="Corridor"/></div>
+      <div class="gimg span6"><img src="assets/img/corridor_wc_2.jpg" alt="Corridor"/></div>
+    </div>
+
+    <div class="grid2" style="margin-top:26px">
+      <div class="card">
+        <img src="assets/img/hall_3.jpg" alt="Hall"/>
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Main Hall" data-zh="主厅长廊">Main Hall</div>
+          <p class="i18n"
+            data-en="Crystal chandeliers, gallery wall and open flow—ideal for salons, showcases and pop-ups."
+            data-zh="水晶灯 + 画廊长廊 + 通透动线，适合沙龙、展示、品牌快闪与媒体活动。"></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/img/ledwall_3.jpg" alt="LED"/>
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Immersive Screens" data-zh="沉浸式屏幕系统">Immersive Screens</div>
+          <p class="i18n"
+            data-en="Dual projection + oversized LED wall for presentations, film nights and brand storytelling."
+            data-zh="双投影 + 超大LED屏，适合发布演示、放映之夜与品牌叙事呈现。"></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="events">
+  <div class="container">
+    <h2 class="i18n" data-en="Events" data-zh="活动类型">Events</h2>
+    <p class="i18n"
+      data-en="Curated gatherings only—built for depth, not noise."
+      data-zh="只做策展式活动：重深度，不重喧闹。"></p>
+
+    <div class="gallery">
+      <div class="card span6">
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Signature Formats" data-zh="核心活动形式">Signature Formats</div>
+          <p class="i18n"
+            data-en="Private Social Nights · Art & Jewelry Salons · Brand Launches · Investor Dinners · Cultural Exchanges"
+            data-zh="私享社交夜 · 艺术/珠宝沙龙 · 品牌发布 · 投资晚宴 · 文化交流"></p>
+        </div>
+      </div>
+      <div class="card span6">
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Guest Experience" data-zh="来宾体验">Guest Experience</div>
+          <p class="i18n"
+            data-en="Warm reception, gallery-level lighting, seamless media setup, and flexible seating for premium hospitality."
+            data-zh="温暖的接待体验、画廊级灯光氛围、顺畅的媒体展示系统、可灵活调整的坐席与动线。"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="partnership">
+  <div class="container">
+    <h2 class="i18n" data-en="Partnership" data-zh="合作方式">Partnership</h2>
+    <p class="i18n"
+      data-en="We welcome long-term partners who value taste, quality, and community."
+      data-zh="欢迎长期合作伙伴：重视审美、品质与社区。"></p>
+
+    <div class="grid2">
+      <div class="card">
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Who We Partner With" data-zh="合作对象">Who We Partner With</div>
+          <p class="i18n"
+            data-en="Fine Jewelry · Art & Design · Luxury Lifestyle · Funds & Founder Communities · Media & Content Studios"
+            data-zh="高级珠宝 · 艺术与设计 · 高端生活方式 · 基金/创业社群 · 媒体与内容机构"></p>
+          <hr class="sep"/>
+          <div class="caption i18n" data-en="Collaboration Options" data-zh="合作形式">Collaboration Options</div>
+          <p class="i18n"
+            data-en="Space Collaboration · Co-branded Events · Pop-up Showcases · Long-term Exhibitions"
+            data-zh="空间合作 · 联名活动 · 快闪展示 · 长期驻场展陈"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="i18n" data-en="Contact" data-zh="联系与预约">Contact</h2>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Address" data-zh="地址">Address</div>
+          <p>225 W 34th St., New York, NY 10122</p>
+          <hr class="sep"/>
+          <div class="caption i18n" data-en="Phone" data-zh="电话">Phone</div>
+          <p>585 501 8888</p>
+          <hr class="sep"/>
+          <div class="caption i18n" data-en="Email" data-zh="邮箱">Email</div>
+          <p>info@manhattaneliteclub.com</p>
+          <p class="small i18n"
+            data-en="(You can replace this email with your real inbox.)"
+            data-zh="（这里可替换成你的真实邮箱。）"></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/img/exterior_street_3.jpg" alt="Location"/>
+        <div class="card-pad">
+          <div class="caption i18n" data-en="Book a Visit" data-zh="预约看场">Book a Visit</div>
+          <p class="i18n"
+            data-en="Send us your preferred time and event concept. We'll respond with availability and a tailored proposal."
+            data-zh="发送你的意向时间与活动类型，我们将回复档期与定制方案。"></p>
+          <div class="cta">
+            <a class="btn primary" href="mailto:info@manhattaneliteclub.com"><span class="i18n" data-en="Email Us" data-zh="邮件联系">Email Us</span></a>
+            <a class="btn" href="#top"><span class="i18n" data-en="Back to Top" data-zh="返回顶部">Back to Top</span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    © <span id="y"></span> Manhattan Elite Club · 225 W 34th St, New York
+    <div class="small">Built for premium gatherings · Invitation-led</div>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="assets/js/main.js"></script>
+<script>
+  (function(){
+    var splash = document.getElementById('introSplash');
+    if(!splash) return;
+    var hide = function(){
+      document.body.classList.add('intro-loaded');
+      window.setTimeout(function(){ try{ splash.remove(); }catch(e){ splash.parentNode && splash.parentNode.removeChild(splash); } }, 900);
+    };
+    window.addEventListener('load', function(){
+      window.setTimeout(hide, 1200);
+    });
+    // Safety: hide after 4s even if load stalls
+    window.setTimeout(hide, 4000);
+  })();
+
+  // Hide the poster once the about video is ready
+  const aboutVideo = document.querySelector('.video video');
+  if (aboutVideo) {
+    aboutVideo.addEventListener('canplay', () => {
+      aboutVideo.closest('.video')?.classList.add('is-ready');
+    }, { once: true });
+  }
+
+</script>
+</body>
+</html>
