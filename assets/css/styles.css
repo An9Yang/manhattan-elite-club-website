@@ -110,8 +110,13 @@ hr.sep{border:none;border-top:1px solid rgba(255,255,255,.10);margin:18px 0}
 @media (max-width: 920px){
   .grid2{grid-template-columns:1fr}
   .hero{min-height:720px}
-  .h1{font-size:40px}
+  .h1{font-size:28px}
+  .sub{font-size:14px}
+  .section p{font-size:14px}
   .nav-links{display:none}
   .gallery{gap:10px}
   .span6,.span4,.span8{grid-column:span 12}
+}
+@media (max-width: 480px){
+  .h1{font-size:22px}
 }
